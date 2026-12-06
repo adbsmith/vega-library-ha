@@ -8,6 +8,6 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/adbsmith/vega-library-ha/issues",
   "requirements": [],
-  "categories": "local_services",
+  "categories": ["local_services"],
   "version": "1.1.2"
 }
